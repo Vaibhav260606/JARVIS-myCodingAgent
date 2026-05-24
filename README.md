@@ -1,5 +1,8 @@
 # JARVIS-myCodingAgent
 
+
+// Initial High - level architecture
+
 User Input
     ↓
 Store Message
